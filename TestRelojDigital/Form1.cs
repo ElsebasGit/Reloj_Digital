@@ -50,6 +50,20 @@ namespace TestRelojDigital
             // 5. Añadir el control a la colección del formulario
             this.Controls.Add(relojCodigo);
             
+            // Botón Iniciar
+            Button btnIniciar = new Button();
+            btnIniciar.Text = "Iniciar";
+            btnIniciar.Location = new Point(50, 200);
+            btnIniciar.Click += (s, e) => relojCodigo.Iniciar();
+            this.Controls.Add(btnIniciar);
+
+            // Botón Detener
+            Button btnDetener = new Button();
+            btnDetener.Text = "Detener";
+            btnDetener.Location = new Point(150, 200);
+            btnDetener.Click += (s, e) => relojCodigo.Detener();
+            this.Controls.Add(btnDetener);
+            
             // Ajustes del Form
             this.Text = "Test Reloj Digital - Práctica RA3";
             this.Size = new Size(500, 300);
